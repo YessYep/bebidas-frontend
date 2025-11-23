@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://bebidas-backend-v1no.onrender.com/api";
 
 function getAuthHeaders() {
   const token = localStorage.getItem("token");

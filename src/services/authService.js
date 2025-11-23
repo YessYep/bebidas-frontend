@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api";
+const API_URL = "https://bebidas-backend-v1no.onrender.com/api";
 
 export async function registerUser(name, email, password) {
   const res = await fetch(`${API_URL}/auth/register`, {
